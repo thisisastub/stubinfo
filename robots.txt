@@ -38,6 +38,8 @@ User-agent: *
 # demo embeds and the BoothTok feed are parts of other pages, not pages of their own
 Disallow: /innovations/model-
 Disallow: /innovations/boothtok/
+# client brand logos are shown on these pages but must never appear in image or brand searches
+Disallow: /assets/brands/
 Allow: /
 
 Sitemap: https://stubblefield.info/sitemap.xml

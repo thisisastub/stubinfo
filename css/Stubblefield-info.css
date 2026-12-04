@@ -13,3 +13,5 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--sf-canvas);color:var(
 .pg10:hover{opacity:1 !important}
 .pg11:hover{opacity:1 !important}
 .pg12:hover{opacity:1 !important}
+/* testimonial avatars: gray ring on hover (the selected one keeps its colour ring) */
+[role=tab]:not([aria-selected=true]):hover{background:var(--sf-text-muted) !important}
