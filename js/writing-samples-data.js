@@ -80,7 +80,7 @@ window.WRITING_SAMPLES = [
     "format": "Blog post",
     "tone": "Informative",
     "stage": "Informational",
-    "image": "/assets/writing/thumb-05-photo.webp"
+    "image": "/assets/writing/dragon-con-stormtroopers.webp"
   },
   {
     "brand": "Discover Atlanta",
