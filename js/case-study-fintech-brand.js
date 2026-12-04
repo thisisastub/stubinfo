@@ -4,7 +4,7 @@
 const CR = {0:{kind:'Film',title:'Cover background film',by:'supplied for this case study'},1:{kind:'Illustration',title:'Empty post composers',by:'drawn for this case study'},2:{kind:'Video',title:'Writing down activity',href:'https://www.pexels.com/video/writing-down-activity-6892916/',by:'by cottonbro studio, via Pexels'},3:{kind:'Photo',title:'Workshop notes',href:'https://commons.wikimedia.org/wiki/File:0211jfTelevision_channels_from_the_Philippines_Miriam_Defensor_Santiagofvf_17.jpg',by:'by Judgefloro, public domain, via Wikimedia Commons'},5:{kind:'Framework',title:'Repurposing / Atomization Matrix',href:'https://contentstrategylibrary.com/tools/repurposing-atomization-matrix/',by:'from Content Strategy Library'},6:{kind:'Screenshot',title:'Financial blog',by:'a fictional publication built for this case study'},7:{kind:'Photo',title:'Discussing business strategy',href:'https://commons.wikimedia.org/wiki/File:Discussing_business_strategy_(Unsplash).jpg',by:'from Unsplash, CC0, via Wikimedia Commons'},8:{kind:'Framework',title:'Hero-Hub-Help',href:'https://contentstrategylibrary.com/tools/hero-hub-help/',by:'developed by Google for YouTube'},9:{kind:'Video',title:'Modern photo editing workspace setup',href:'https://www.pexels.com/video/modern-photo-editing-workspace-setup-36512046/',by:'by Jakub Zerdzicki, via Pexels, icons from Flaticon'}};
 const INL = [8];
 const N = 10;
-const EXIT = '/content-strategy.html';
+const EXIT = '/content-strategy';
 const pad = (n) => String(n).padStart(2, '0');
 class Component extends DCLogic {
   state = { i: 0, cred: false, crOpen: false };
