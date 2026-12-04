@@ -67,6 +67,38 @@ window.WRITING_SAMPLES = [
     "image": "/assets/writing/thumb-04.webp"
   },
   {
+    "brand": "AdvancedPractice.com",
+    "logo": "/assets/brands/advancedpractice-white.svg",
+    "logoHeight": 30,
+    "title": "In-Demand APP Specialties",
+    "href": "https://www.advancedpractice.com/articles/advanced-practice-specialties-that-are-in-high-demand/",
+    "summary": "Where NPs, PAs, CRNAs and CNMs are needed most.",
+    "blurb": "Physician shortages strain hospitals and wear down the staff who remain, and advanced practitioners are filling the gaps. This post maps the specialties where NPs, PAs, CRNAs and CNMs are most in demand, and how locum tenens work fits their career goals.",
+    "audience": "Advanced practice providers",
+    "goal": "Drive job applications",
+    "role": "Writer",
+    "format": "Blog post",
+    "tone": "Informative",
+    "stage": "Informational",
+    "image": "/assets/writing/advanced-practice-np.webp"
+  },
+  {
+    "brand": "Venn Workforce Optimization",
+    "logo": "/assets/brands/venn-white.svg",
+    "logoHeight": 44,
+    "title": "Measuring What Matters",
+    "href": "https://vennworkforce.com/measuring-what-matters",
+    "summary": "Turning workforce data into operational wins.",
+    "blurb": "As health systems fight a tug-of-war for talent, efficiency is no longer a luxury but a strategic imperative. This 40-page eBook lays out a roadmap for measuring the workforce data that matters, aligning teams from the C-suite to the front lines around smarter staffing.",
+    "audience": "Health system executives",
+    "goal": "Educate + drive business",
+    "role": "Writer",
+    "format": "eBook",
+    "tone": "Informative",
+    "stage": "Informational / Decision",
+    "image": "/assets/writing/venn-measuring.webp"
+  },
+  {
     "brand": "Discover Atlanta",
     "logo": "/assets/brands/discover-atlanta-white.svg",
     "logoHeight": 42,
