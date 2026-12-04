@@ -3,5 +3,5 @@
 
 /* hover/focus states (were inline style-hover attributes) */
 /* footer links behave like the header nav: muted at rest, white on hover */
-.ft1,.ft2,.ft3,.ft4,.ft5,.ft6,.ft7{color:var(--sf-text-muted) !important;transition:color 160ms cubic-bezier(.2,.7,.2,1)}
-.ft1:hover,.ft2:hover,.ft3:hover,.ft4:hover,.ft5:hover,.ft6:hover,.ft7:hover{color:#FFFFFF !important}
+.ft1,.ft2,.ft3,.ft4,.ft5,.ft6,.ft7,.ft8{color:var(--sf-text-muted) !important;transition:color 160ms cubic-bezier(.2,.7,.2,1)}
+.ft1:hover,.ft2:hover,.ft3:hover,.ft4:hover,.ft5:hover,.ft6:hover,.ft7:hover,.ft8:hover{color:#FFFFFF !important}

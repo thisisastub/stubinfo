@@ -1,0 +1,36 @@
+/* Writing samples v1. Values match Writing Samples 4.0.dc.html. */
+.ws-main{max-width:1200px;margin:0 auto;padding:96px clamp(20px,5vw,64px) 128px;box-sizing:border-box;display:grid;gap:64px}
+.ws-intro{display:grid;gap:24px;max-width:900px}
+.ws-intro h1{margin:0;text-wrap:balance}
+.ws-intro p{margin:0;max-width:60ch;text-wrap:pretty}
+.ws-list{display:grid;border-bottom:1px solid var(--sf-rule)}
+.ws-row{display:flex;flex-wrap:wrap;gap:32px 56px;align-items:center;padding:40px 0;border-top:1px solid var(--sf-rule)}
+
+/* Card: the only link in the row */
+.ws-card{flex:0 1 440px;min-width:min(100%,300px);position:relative;aspect-ratio:16/10;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;background:var(--sf-surface);border-radius:2px;text-decoration:none;color:var(--sf-text)}
+.ws-card__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform 900ms cubic-bezier(.2,.8,.2,1)}
+.ws-card__shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(17,19,21,.55),rgba(17,19,21,.4) 30%,rgba(17,19,21,.85) 60%,rgba(17,19,21,.97))}
+.ws-card__blurb{position:absolute;inset:0;padding:20px 72px 20px 20px;display:flex;align-items:flex-end;background:rgba(17,19,21,.82);opacity:0;transition:opacity 240ms cubic-bezier(.2,.7,.2,1)}
+.ws-card__blurb span{font:400 15px/1.5 var(--sf-font-body);color:var(--sf-text);text-wrap:pretty}
+.ws-card__logo{position:absolute;top:20px;left:20px;display:flex}
+.ws-card__logo img{width:auto;max-width:200px;display:block}
+.ws-card__arrow{position:absolute;bottom:20px;right:20px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:2px;background:rgba(17,19,21,.72);backdrop-filter:blur(24px) saturate(140%);-webkit-backdrop-filter:blur(24px) saturate(140%);color:var(--sf-text)}
+.ws-card__arrow svg{display:block}
+.ws-card__front{position:relative;padding:20px 72px 20px 20px;display:flex;flex-direction:column;gap:6px;transition:opacity 240ms cubic-bezier(.2,.7,.2,1)}
+.ws-card__title{font:500 24px/1.15 var(--sf-font-display);letter-spacing:-.02em;text-wrap:balance}
+.ws-card__summary{font:400 15px/1.45 var(--sf-font-body);text-wrap:pretty}
+
+/* Hover / keyboard focus: zoom image, swap title+summary for the long blurb. Logo stays. */
+.ws-card:hover .ws-card__img,.ws-card:focus-visible .ws-card__img{transform:scale(1.05)}
+.ws-card:hover .ws-card__front,.ws-card:focus-visible .ws-card__front{opacity:0}
+.ws-card:hover .ws-card__blurb,.ws-card:focus-visible .ws-card__blurb{opacity:1}
+
+/* Facts: plain text, not linked */
+.ws-facts{flex:1 1 360px;min-width:0;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:32px;align-content:center}
+.ws-fact{display:grid;gap:10px;align-content:start;justify-items:center;text-align:center}
+.ws-fact__icon{display:block;color:var(--sf-text-muted)}
+.ws-fact__text{display:grid;gap:2px}
+.ws-fact__label{color:var(--sf-text-muted);opacity:.7}
+.ws-fact__value{font:400 16px/24px var(--sf-font-body);color:var(--sf-text);text-wrap:pretty}
+
+@media (prefers-reduced-motion:reduce){.ws-card__img,.ws-card__front,.ws-card__blurb{transition:none}.ws-card:hover .ws-card__img,.ws-card:focus-visible .ws-card__img{transform:none}}
