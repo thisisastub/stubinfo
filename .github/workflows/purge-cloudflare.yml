@@ -1,0 +1,33 @@
+# Clears Cloudflare's cache after each GitHub Pages deploy, so new CSS/JS shows up right away.
+# Skip it for one push by putting [skip purge] in the commit message.
+# Run it by hand from the repo's Actions tab: "Purge Cloudflare cache" -> Run workflow.
+# Needs two repo secrets: CF_API_TOKEN (Zone > Cache Purge permission) and CF_ZONE_ID.
+name: Purge Cloudflare cache
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  purge:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       !contains(github.event.workflow_run.head_commit.message, '[skip purge]'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge everything
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ZONE_ID: ${{ secrets.CF_ZONE_ID }}
+        run: |
+          res=$(curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}')
+          echo "$res" | grep -q '"success":true' || { echo "Purge failed: $res"; exit 1; }
+          echo "Cloudflare cache purged."
